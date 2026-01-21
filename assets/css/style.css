@@ -1,0 +1,104 @@
+.rbud-container {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 5px;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.rbud-title {
+    color: #0073aa;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.rbud-warning {
+    background: #fff4e5;
+    border: 1px solid #ffb900;
+    padding: 10px;
+    border-radius: 3px;
+    color: #cc6600;
+    margin-bottom: 20px;
+}
+
+.rbud-success {
+    background: #e7f7e7;
+    border: 1px solid #46b450;
+    padding: 10px;
+    border-radius: 3px;
+    color: #22863a;
+    margin-bottom: 20px;
+}
+
+.rbud-label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.rbud-select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+}
+
+.rbud-button {
+    background: #0073aa;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.rbud-button:hover {
+    background: #005177;
+}
+
+.notice {
+    display: none !important
+}
+
+.rbud-coffee-section,
+.rbud-services-section {
+    margin-top: 30px;
+    text-align: center;
+    padding: 20px;
+    background: #f1f8ff;
+    border: 1px solid #cce5ff;
+    border-radius: 5px;
+}
+
+.rbud-coffee-title,
+.rbud-services-title {
+    font-size: 20px;
+    color: #0073aa;
+    margin-bottom: 10px;
+}
+
+.rbud-coffee-text,
+.rbud-services-text {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.rbud-coffee-button,
+.rbud-services-contact a {
+    display: inline-block;
+    background: #ff813f;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.rbud-coffee-button:hover,
+.rbud-services-contact a:hover {
+    background: #e37035;
+}
